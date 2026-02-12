@@ -1,4 +1,4 @@
-# SSH Dashboard
+# 💻 SSH Dashboard
 
 **Modern, Secure, Local-First SSH Client for Power Users.**
 
